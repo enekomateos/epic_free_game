@@ -108,3 +108,4 @@ PlateUp!
 1000xRESIST
 Graveyard Keeper
 Demonic Mahjong
+Dungeon Clawler
